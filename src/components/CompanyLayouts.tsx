@@ -14,6 +14,7 @@ import {
   CreditCard,
   AlertCircle
 } from 'lucide-react';
+import { NAQELLayout, ZajilLayout, SaudiPostLayout, UPSLayout } from '@/components/MoreCompanyLayouts';
 
 interface CompanyLayoutProps {
   companyKey: string;
@@ -480,6 +481,14 @@ export const getCompanyLayout = (companyKey: string) => {
       return FedExLayout;
     case 'smsa':
       return SMSALayout;
+    case 'naqel':
+      return NAQELLayout;
+    case 'zajil':
+      return ZajilLayout;
+    case 'saudipost':
+      return SaudiPostLayout;
+    case 'ups':
+      return UPSLayout;
     default:
       return AramexLayout;
   }
